@@ -14,11 +14,17 @@ I work by one rule: **learn something, build something, write it up.**
 
 ## Building
 
-<a href="https://github.com/fmckie/kleio"><img src="assets/kleio.webp" width="100%" alt="Kleio on a Mac. It has fixed a checkout bug that charged customers twice, and the changed code sits beside the conversation."></a>
+<a href="https://github.com/fmckie/kleio"><img src="assets/kleio-demo.webp" width="100%" alt="Kleio at work on a Mac. Someone types that their model scores 100% in testing but gets new digits wrong. Kleio reads the code, changes the training line so the model no longer sees the test data, and runs the tests. Both pass, and it reports the real accuracy: 85.8%."></a>
 
-Most AI apps only give you their own AI. **[Kleio](https://github.com/fmckie/kleio)** is my free, open-source Mac app that lets you pick a different one for each job. Use it to chat, write code, make videos, or run AI helpers that work to a schedule. It's had six public releases since October, and an iPhone app is on the way.
+<p align="center">
+  <em>A real run, with the waiting sped up. I planted the bug: this digit reader was trained on its own test answers, so its 100% was really 85.8%. A free AI model on my own Mac fixed it in just over two minutes.</em>
+</p>
 
-It's built on Ken Kai's [GG Framework](https://github.com/KenKaiii/gg-framework). I added the always-on host, the link between your devices, the AI helpers and voice.
+### Kleio: one workspace for everything you do with AI
+
+Right now you need one AI app to chat, another to code and another to make videos, and you start from scratch in each one. **[Kleio](https://github.com/fmckie/kleio) is an AI harness that does it all from one Mac app.** Bring your own AI, connect it up and tell Kleio what you need. It can research a question, build an app, make a video or run a team of AI helpers, like Grok Bot. It remembers you, and you can switch AI whenever you like. Free and open source.
+
+<sub>Built on Ken Kai's [GG Framework](https://github.com/KenKaiii/gg-framework). I added the always-on host, the link between your devices, the AI helpers, voice and the iPhone app, which is releasing soon.</sub>
 
 ## Researching
 
