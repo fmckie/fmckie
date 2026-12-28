@@ -15,15 +15,24 @@ I’m finishing an MSc in Artificial Intelligence at **Queen Mary University of 
 
 Each project tackles a different part of the same question: when can you trust an AI’s answer?
 
-<img src="assets/route.svg" width="100%" alt="Four projects in order. July: news checker, a model can be confident and wrong. August: AI-writing detector, it should know when not to answer. December: MSc dissertation, a reply can reveal a likely mistake. Now: Kleio, a second model checks the first.">
+<img src="assets/projects.svg" width="100%" alt="Four projects in order. July: news checker, check the story against evidence. August: AI-writing detector, it should know when not to answer. December: MSc dissertation, a reply can reveal a likely mistake. Now: Kleio, a second model checks the first.">
 
 ### [1. News checker](https://github.com/KP-365/Fake_news)
 
-<a href="https://github.com/KP-365/Fake_news"><img src="assets/news-checker.webp" width="100%" alt="Screen recording. A genuine NASA headline is typed into the news checker. The classifier labels it fake with 98.42% confidence. The web search then finds sources that support the headline."></a>
+<a href="https://github.com/KP-365/Fake_news"><img src="assets/news-checker-demo.webp" width="100%" alt="Screen recording of the news checker. A hoax headline about 5G and coronavirus is labelled fake with 99.37% confidence, rated very stable and refuted by web evidence. A genuine headline about the Federal Reserve is then labelled real with 99.57% confidence, rated stable and supported by web evidence."></a>
 
-Our classifier was 99.6% accurate on unseen articles, yet it is 98% sure that this genuine NASA headline is fake. On 100 uncertain articles, letting the web search overrule it fixed 11 labels but broke 23. The app therefore shows both and leaves the decision to the reader.
+A framework for spotting fake news that tests each story in several ways, so you can see the reasons behind the answer:
 
-<sub><b>Team of three.</b> I built the web app, deployment and explanations, and ran the override test. The recording’s wait is shortened. RoBERTa, LoRA, DeBERTa, Gradio.</sub>
+1. **Classify:** a fine-tuned RoBERTa model labels the story real or fake.
+2. **Measure certainty:** the model repeats its prediction 30 times with small random changes, to show how stable the answer is.
+3. **Check the evidence:** a web search finds sources, and a second model judges whether they support or refute the claim.
+4. **Explain:** Claude can turn those results into plain English, but can’t change the label.
+
+The classifier was 99.6% accurate on 9,398 articles held back from its dataset, compared with 95.3% for a simpler word-based model.
+
+**My part in a team of three:** I built the explanation step, the pipeline that joins all four stages, the web app and its public deployment. I also fixed the training code, packaged the model for use, made the web search more reliable, and ran the baseline and evidence-check evaluations.
+
+<sub>RoBERTa, LoRA, DeBERTa, Claude, Gradio, Hugging Face. Waits in the recording are shortened.</sub>
 
 ### [2. AI-writing detector](https://github.com/fmckie/cw2-short-text-detection)
 
