@@ -53,10 +53,7 @@ A free Mac app where one AI model can do the work and another can check it. Here
 
 ## Also built
 
-| Project | What it does |
-| :-- | :-- |
-| [**MD-Pilot**](https://md-pilot.com) | A LangGraph research agent behind 85 health articles, with human review before publication |
-| [**AI-image detector**](https://github.com/fmckie/220231053-251104382-cifake-robustness) | A two-person study where training on noisy images raised accuracy on blurred ones by 14 and 22 points |
+**[MD-Pilot](https://md-pilot.com)** is a LangGraph research agent behind 85 health articles, with human review before publication.
 
 ## Work with me
 
