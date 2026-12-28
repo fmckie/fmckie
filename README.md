@@ -47,7 +47,7 @@ I tested how early you can tell that a group of language models is about to be w
 
 A free Mac app where one AI model can do the work and another can check it. Here, an AI polishes a client email and drops the condition on a discount. Typing `@help` asks a second model to check it, while Autopilot reviews the work automatically. Next, I plan to benchmark it against Claude Code and Codex, counting the errors a review introduces as well as those it fixes.
 
-<img src="assets/kleio.svg" width="100%" alt="How Kleio fits together. A Mac app, and an iPhone app in testing, connect to an always-on Mac that runs the host, device link, AI helpers, voice and the coding and review engine. It works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the iPhone app, host, device link, AI helpers and voice.">
+<img src="assets/kleio-map.svg" width="100%" alt="How Kleio fits together. A Mac app, and an iPhone app in testing, connect to an always-on Mac that runs the host, device link, AI helpers, voice and the coding and review engine. It works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the iPhone app, host, device link, AI helpers and voice.">
 
 <sub>The video shows the real app with a scripted example.</sub>
 
