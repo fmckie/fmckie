@@ -6,10 +6,10 @@ I’m finishing an MSc in Artificial Intelligence at **Queen Mary University of 
 
 | What I do | Where to see it |
 | :-- | :-- |
-| **Train and deploy models** | [AI-writing detector](#2-ai-writing-detector) and [news checker](#1-news-checker) |
-| **Test whether they can be trusted** | [MSc dissertation](#3-msc-dissertation), on when language models are wrong |
-| **Build AI products** | [Kleio](#4-kleio), an open-source Mac app for working with different AI models |
-| **Run AI in production** | [MD-Pilot](#also-built), a research agent for published health articles |
+| **Train and deploy models** | [AI-writing detector](https://github.com/fmckie/cw2-short-text-detection) and [news checker](https://github.com/KP-365/Fake_news) |
+| **Test whether they can be trusted** | [MSc dissertation](https://github.com/fmckie/Dissertations-supporting-material), on when language models are wrong |
+| **Build AI products** | [Kleio](https://github.com/fmckie/kleio), an open-source Mac app for working with different AI models |
+| **Run AI in production** | [MD-Pilot](https://md-pilot.com), a research agent for published health articles |
 
 ## Four projects, one question
 
@@ -47,9 +47,9 @@ I tested how early you can tell that a group of language models is about to be w
 
 A free Mac app where one AI model can do the work and another can check it. Here, an AI polishes a client email and drops the condition on a discount. Typing `@help` asks a second model to check it, while Autopilot reviews the work automatically. Next, I plan to benchmark it against Claude Code and Codex, counting the errors a review introduces as well as those it fixes.
 
-<img src="assets/kleio.svg" width="100%" alt="How Kleio fits together. A Mac app, and an iPhone app in testing, connect to an always-on Mac that runs the host, device link, AI helpers, voice and the coding and review engine. It works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the iPhone app, host, device link, AI helpers and voice. The Mac app and engine are adapted from GG Framework.">
+<img src="assets/kleio.svg" width="100%" alt="How Kleio fits together. A Mac app, and an iPhone app in testing, connect to an always-on Mac that runs the host, device link, AI helpers, voice and the coding and review engine. It works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the iPhone app, host, device link, AI helpers and voice.">
 
-<sub>Built on Ken Kai’s <a href="https://github.com/KenKaiii/gg-framework">GG Framework</a>. The video shows the real app with a scripted example.</sub>
+<sub>The video shows the real app with a scripted example.</sub>
 
 ## Also built
 
