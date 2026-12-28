@@ -1,54 +1,65 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Finn McKie, Machine Learning and AI Engineer, London. The skyline shows which models my stopping rule would have queried on each of 53 trading days.">
+  <img src="assets/hero.svg" width="100%" alt="Finn McKie, Machine Learning and AI Engineer, London. Neural networks: text passes through a network that decides whether a human or AI wrote it. AI engineering: a request goes to an agent with search, data, code and memory, and a check sends the work back until the answer is ready.">
 </p>
 
-I’m now finishing my MSc in Artificial Intelligence at **Queen Mary University of London**, where I achieved Distinctions in six of my seven taught modules. Alongside my studies, I built [**Kleio**](https://github.com/fmckie/kleio), a free, open-source Mac application for working with different AI models on the same project.
+I’m finishing an MSc in Artificial Intelligence at **Queen Mary University of London**, with Distinctions in six of my seven taught modules. I train and test machine learning models, and I build the software that puts them to use.
 
-My research focuses on how early I can identify a likely error in a language model’s answer. In Kleio, I’m investigating whether asking a second model to review AI-generated code reduces the time people spend checking it themselves.
+| What I do | Where to see it |
+| :-- | :-- |
+| **Train and deploy models** | [AI-writing detector](#2-ai-writing-detector) and [news checker](#1-news-checker) |
+| **Test whether they can be trusted** | [MSc dissertation](#3-msc-dissertation), on when language models are wrong |
+| **Build AI products** | [Kleio](#4-kleio), an open-source Mac app for working with different AI models |
+| **Run AI in production** | [MD-Pilot](#also-built), a research agent for published health articles |
 
-## Machine learning and model uncertainty
+## Four projects, one question
 
-Knowing how often a model is wrong is different from knowing when it is wrong. I first encountered this distinction in a machine learning project at Queen Mary. I fine-tuned a language model called DistilBERT to [distinguish human writing from AI-generated text](https://github.com/fmckie/cw2-short-text-detection).
+Each project tackles a different part of the same question: when can you trust an AI’s answer?
 
-Given twenty words, the model distinguished the two reliably. Given five, it performed no better than chance. I therefore designed the detector to withhold a judgement rather than risk wrongly attributing someone’s writing to AI.
+<img src="assets/route.svg" width="100%" alt="Four projects in order. July: news checker, a model can be confident and wrong. August: AI-writing detector, it should know when not to answer. December: MSc dissertation, a reply can reveal a likely mistake. Now: Kleio, a second model checks the first.">
 
-The length of a passage gave me some indication of the risk of error before I ran the detector. In [my MSc dissertation](https://github.com/fmckie/Dissertations-supporting-material), I investigated whether I could anticipate errors in a forecasting task in much the same way.
+### 1. News checker
 
-I asked five language models to predict whether the S&P 500 would rise or fall the following trading day. I took the direction chosen by at least three models as the majority forecast. Recent market movements gave some indication of when the vote would be narrowly divided, but no reliable warning of when the majority would be wrong.
+<a href="https://github.com/KP-365/Fake_news"><img src="assets/news-checker.webp" width="100%" alt="Screen recording. A genuine NASA headline is typed into the news checker. The classifier labels it fake with 98.42% confidence. The web search then finds sources that support the headline."></a>
 
-Rather than consult all five models every day, I developed a rule to decide when to ask another model and when to stop. In a replay of 53 trading days, this approach, known as **adaptive querying**, would have required **57% fewer model calls** (113 rather than 265). I could not establish whether it preserved accuracy.
+Our classifier was 99.6% accurate on unseen articles, yet it is 98% sure that this genuine NASA headline is fake. On 100 uncertain articles, letting the web search overrule it fixed 11 labels but broke 23. The app therefore shows both and leaves the decision to the reader.
 
-<sub>The skyline above shows the replay. Each column represents one trading day and each lit window a model the rule would have consulted.</sub>
+<sub><b>Team of three.</b> I built the web app, deployment and explanations, and ran the override test. The recording’s wait is shortened. RoBERTa, LoRA, DeBERTa, Gradio. <a href="https://github.com/KP-365/Fake_news">Code</a></sub>
 
-## Automated code review in Kleio
+### 2. AI-writing detector
 
-I built Kleio because moving between AI applications often meant explaining the same project several times. Kleio brings research, coding and video creation into one workspace. Users can choose a model for each task and run models locally to keep their work on their Mac.
+<a href="https://github.com/fmckie/cw2-short-text-detection"><img src="assets/detector.svg" width="100%" alt="Results on 2,386 test posts. With 5 words the detector answered 2% of posts and was right on 45% of those. With 10 words, 18% and 93%. With 15 words, 33% and 98%. With 20 words, 35% and 99%."></a>
 
-My dissertation showed me why a second opinion needs to be evaluated. A second model can correct an error, but it can also introduce one. In Kleio, rather than ask two models to write separate solutions, I can assign one to write the code and the other to check it against my original request.
+I fine-tuned DistilBERT to tell human posts from AI-generated ones, and to decline when it has too little to go on. With twenty words, it answers about a third of posts and gets 99% of those right.
 
-With **Autopilot** enabled, the reviewer explains what needs to change if it finds a bug or a missed requirement. Kleio automatically sends those instructions back to the coding agent and submits the revised code for review.
+<sub><b>Individual project.</b> PyTorch, Hugging Face Transformers, scikit-learn, conformal prediction. <a href="https://github.com/fmckie/cw2-short-text-detection">Code</a></sub>
 
-<sub>I built Kleio on Ken Kai’s [GG Framework](https://github.com/KenKaiii/gg-framework). My contributions include the always-on host, device pairing, custom AI helpers, voice and the iPhone companion. [MIT licence](https://github.com/fmckie/kleio/blob/main/LICENSE).</sub>
+### 3. MSc dissertation
 
-## Evaluating Kleio
+<a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/dissertation.svg" width="100%" alt="Three chances to catch a wrong answer. Before asking: recent prices gave no reliable warning of a wrong market forecast. After a reply: on maths questions, reply length and wording pointed to mistakes. Asking another: stopping early would have used 113 model calls instead of 265 over 53 days. A second opinion fixed 96 wrong answers and spoiled 121 right ones over 455 days."></a>
 
-I have found that I spend less time checking code on my own projects with Autopilot. To measure the effect, I plan to benchmark Kleio’s two-model workflow against single-model configurations of **Claude Code** and **OpenAI Codex**.
+I tested how early you can tell that a group of language models is about to be wrong. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy.
 
-I will also run the same tasks in Kleio without review and with one model in both roles. This will help me distinguish the benefit of reviewing the code from that of using a different model to do so.
+<sub><b>Individual research.</b> I fixed the main tests’ rules before reading the results. <a href="https://github.com/fmckie/Dissertations-supporting-material">Notebooks and results</a></sub>
 
-I will measure task success, elapsed time, manual review time and tokens per successful task. Running the same tests before and after review will allow me to count both the errors the revisions correct and those they introduce.
+### 4. Kleio
 
-<details>
-<summary>Demonstration: identifying a data leak in a machine learning project</summary>
+<a href="https://github.com/fmckie/kleio"><img src="assets/kleio-deal-email.webp" width="100%" alt="Kleio checking a client email. The writer offers 10% off if the client signs for 12 months, and the AI’s version drops the condition. Typing @help asks a second AI, which spots the mistake, and one click puts it right. With Autopilot on, the second AI then notices by itself that the price has lost the words plus VAT, and it is corrected."></a>
 
-<p>I deliberately included the test data when training a model to recognise handwritten digits. Its reported accuracy was 100%. In this recording, a single local model in Kleio identified the overlap, corrected the training code and reran the tests. Accuracy on unseen digits was 85.8%. I have shortened the waiting time in the recording.</p>
+A free Mac app where one AI model can do the work and another can check it. Here, an AI polishes a client email and drops the condition on a discount. Typing `@help` asks a second model to check it, while Autopilot reviews the work automatically. Next, I plan to benchmark it against Claude Code and Codex, counting the errors a review introduces as well as those it fixes.
 
-<a href="https://github.com/fmckie/kleio"><img src="assets/kleio-demo.webp" width="100%" alt="Kleio identifies and corrects a data leak in a digit classifier, then reruns the tests."></a>
+<img src="assets/kleio.svg" width="100%" alt="How Kleio fits together. A Mac app, and an iPhone app in testing, connect to an always-on Mac that runs the host, device link, AI helpers, voice and the coding and review engine. It works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the iPhone app, host, device link, AI helpers and voice. The Mac app and engine are adapted from GG Framework.">
 
-</details>
+<sub>Built on Ken Kai’s <a href="https://github.com/KenKaiii/gg-framework">GG Framework</a>. The video shows the real app with a scripted example. <a href="https://github.com/fmckie/kleio">Code and download</a></sub>
+
+## Also built
+
+| Project | What it does |
+| :-- | :-- |
+| [**MD-Pilot**](https://md-pilot.com) | A LangGraph research agent behind 85 health articles, with human review before publication |
+| [**AI-image detector**](https://github.com/fmckie/220231053-251104382-cifake-robustness) | A two-person study where training on noisy images raised accuracy on blurred ones by 14 and 22 points |
 
 ## Work with me
 
-I’m based in London and interested in roles that combine machine learning and AI engineering. I particularly enjoy working with people in fields that are new to me, understanding how they make decisions and building software that helps them check the results. [Get in touch](https://x.com/finnaim1960).
+I’m in London and looking for machine learning and AI engineering roles. Get in touch on [LinkedIn](https://www.linkedin.com/in/finn-mckie-249541222) or by email at [wfmckie@gmail.com](mailto:wfmckie@gmail.com).
 
 <sub><b>Tools:</b> Python, PyTorch, Hugging Face Transformers, scikit-learn, LangGraph, Pydantic AI, pgvector, MCP, FastAPI, Postgres, Redis, Docker, AWS</sub>
