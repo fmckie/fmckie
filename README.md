@@ -8,7 +8,7 @@ I’m finishing an MSc in Artificial Intelligence at **Queen Mary University of 
 | :-- | :-- |
 | **Train and deploy models** | [AI-writing detector](https://github.com/fmckie/cw2-short-text-detection) and [news checker](https://github.com/KP-365/Fake_news) |
 | **Test whether they can be trusted** | [MSc dissertation](https://github.com/fmckie/Dissertations-supporting-material), on when language models are wrong |
-| **Build AI products** | [Kleio](https://github.com/fmckie/kleio), an open-source Mac app for working with different AI models |
+| **Build AI products** | [Kleio](https://github.com/fmckie/kleio), an open-source AI harness that brings chat, code, video and AI helpers into one Mac app |
 | **Run AI in production** | [MD-Pilot](https://md-pilot.com), a research agent for published health articles |
 
 ## Four projects, one question
@@ -54,7 +54,9 @@ I tested how early you can tell that a group of language models is about to be w
 
 <a href="https://github.com/fmckie/kleio"><img src="assets/kleio-deal-email.webp" width="100%" alt="Kleio checking a client email. The writer offers 10% off if the client signs for 12 months, and the AI’s version drops the condition. Typing @help asks a second AI, which spots the mistake, and one click puts it right. With Autopilot on, the second AI then notices by itself that the price has lost the words plus VAT, and it is corrected."></a>
 
-A free Mac app where one AI model can do the work and another can check it. Here, an AI polishes a client email and drops the condition on a discount. Typing `@help` asks a second model to check it, while Autopilot reviews the work automatically. Next, I plan to benchmark it against Claude Code and Codex, counting the errors a review introduces as well as those it fixes.
+Kleio is an **AI harness**: software that connects an AI model to your files, tools and memory so it can get work done. It’s one free Mac app for chatting, coding, making videos and running AI helpers on a schedule. You can switch models without starting again, so you spend less time moving between apps.
+
+One model can do the work and another can check it. Here, an AI polishes a client email and drops the condition on a discount. Typing `@help` asks a second model to check it, while Autopilot reviews the work automatically. Next, I plan to benchmark it against Claude Code and Codex, counting the errors a review introduces as well as those it fixes.
 
 <img src="assets/kleio-map.svg" width="100%" alt="How Kleio fits together. A Mac app, and an iPhone app in testing, connect to an always-on Mac that runs the host, device link, AI helpers, voice and the coding and review engine. It works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the iPhone app, host, device link, AI helpers and voice.">
 
