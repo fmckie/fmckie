@@ -15,7 +15,7 @@ I’m finishing an MSc in Artificial Intelligence at **Queen Mary University of 
 
 Each project tackles a different part of the same question: when can you trust an AI’s answer?
 
-<img src="assets/projects.svg" width="100%" alt="Four projects in order. July: news checker, check the story against evidence. August: AI-writing detector, it should know when not to answer. December: MSc dissertation, a reply can reveal a likely mistake. Now: Kleio, a second model checks the first.">
+<img src="assets/timeline.svg" width="100%" alt="Four projects in order. July: news checker, check the story against evidence. August: AI-writing detector, it should know when not to answer. December: MSc dissertation, when to ask a second model. Now: Kleio, a second model checks the first.">
 
 ### [1. News checker](https://github.com/KP-365/Fake_news)
 
@@ -46,7 +46,7 @@ I fine-tuned DistilBERT to tell human posts from AI-generated ones, and to decli
 
 <a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/dissertation.svg" width="100%" alt="Three chances to catch a wrong answer. Before asking: recent prices gave no reliable warning of a wrong market forecast. After a reply: on maths questions, reply length and wording pointed to mistakes. Asking another: stopping early would have used 113 model calls instead of 265 over 53 days. A second opinion fixed 96 wrong answers and spoiled 121 right ones over 455 days."></a>
 
-I tested how early you can tell that a group of language models is about to be wrong. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy.
+I tested how early you can tell that a group of language models is about to be wrong. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy. A second opinion can fix a wrong answer or spoil a right one, so I’m now taking that question into Kleio.
 
 <sub><b>Individual research.</b> I fixed the main tests’ rules before reading the results.</sub>
 
@@ -56,7 +56,9 @@ I tested how early you can tell that a group of language models is about to be w
 
 **Kleio is a free Mac app that keeps your work in one place and lets you choose which AI does it.** I open it instead of the Claude app when I want one AI to do the job and a different one to check it.
 
-Here, an AI polishes a client email and drops the condition on a discount. Typing `@help` asks a second model to check it, while Autopilot reviews the work automatically. Next, I plan to benchmark it against Claude Code and Codex, counting the errors a review introduces as well as those it fixes.
+Here, an AI polishes a client email and drops the condition on a discount. Typing `@help` asks a second model to check it, while Autopilot reviews the work automatically.
+
+Kleio takes the question from my dissertation into software engineering: when is a second model worth asking? Code suits it because you can run the result and see whether the review helped. Next, I plan to benchmark Kleio against Claude Code and Codex, counting the errors a review introduces as well as those it fixes.
 
 Underneath, Kleio is an open-source AI harness: the software that connects a model to your files, tools and memory. Chat, code, video and scheduled AI helpers all run on it, so you can change models without starting again.
 
