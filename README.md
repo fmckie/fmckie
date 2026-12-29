@@ -4,6 +4,8 @@
 
 I’m finishing an MSc in Artificial Intelligence at **Queen Mary University of London**, with Distinctions in six of my seven taught modules. I train and test machine learning models, and I build the software that puts them to use.
 
+**I’m predicted a Distinction overall.**
+
 | What I do | Where to see it |
 | :-- | :-- |
 | **Train and deploy models** | [AI-writing detector](https://github.com/fmckie/cw2-short-text-detection) and [news checker](https://github.com/KP-365/Fake_news) |
