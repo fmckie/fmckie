@@ -44,9 +44,9 @@ I fine-tuned DistilBERT to tell human posts from AI-generated ones, and to decli
 
 ### [3. MSc dissertation](https://github.com/fmckie/Dissertations-supporting-material)
 
-<a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/dissertation.svg" width="100%" alt="Three chances to catch a wrong answer. Before asking: recent prices gave no reliable warning of a wrong market forecast. After a reply: on maths questions, reply length and wording pointed to mistakes. Asking another: stopping early would have used 113 model calls instead of 265 over 53 days. A second opinion fixed 96 wrong answers and spoiled 121 right ones over 455 days."></a>
+<a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/uncertainty.svg" width="100%" alt="Three ways to spot AI uncertainty, tested on synthetic returns, S&amp;P 500 returns and maths questions. Before asking: recent prices gave no reliable warning in 9 synthetic tests or over 93 S&amp;P 500 days; not tested on maths. After a reply: the first reply flagged group errors in 1 of 10 synthetic tests, while replies gave clues to a model’s own mistakes for 3 of 5 models on the S&amp;P 500 and 5 of 5 on maths. Asking one by one: 57% fewer calls on the S&amp;P 500 and on maths, with the effect on accuracy still unclear; not tested on synthetic returns."></a>
 
-I tested how early you can tell that a group of language models is about to be wrong. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy. A second opinion can fix a wrong answer or spoil a right one, so I’m now taking that question into Kleio.
+I tested how early you can tell that a group of language models is about to be wrong, using synthetic market returns, real S&P 500 returns and maths questions. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy. Over 455 market days, switching to a second model fixed 96 wrong answers but spoiled 121 right ones, so I’m now taking that question into Kleio.
 
 <sub><b>Individual research.</b> I fixed the main tests’ rules before reading the results.</sub>
 
@@ -62,7 +62,7 @@ Kleio takes the question from my dissertation into software engineering: when is
 
 Underneath, Kleio is an open-source AI harness: the software that connects a model to your files, tools and memory. Chat, code, video and scheduled AI helpers all run on it, so you can change models without starting again.
 
-<img src="assets/kleio-map.svg" width="100%" alt="How Kleio fits together. A Mac app, and an iPhone app in testing, connect to an always-on Mac that runs the host, device link, AI helpers, voice and the coding and review engine. It works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the iPhone app, host, device link, AI helpers and voice.">
+<img src="assets/kleio-check.svg" width="100%" alt="One AI does the work and another checks it. In Kleio’s Code sessions, a first AI does the task and a second AI checks it, sending it back if it finds a mistake. @help asks for a check whenever you like, and Autopilot reviews finished work. Choose from Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the always-on host, device link, AI helpers, voice calls and the iPhone app, which is in testing.">
 
 <sub>The video shows the real app with a scripted example.</sub>
 
