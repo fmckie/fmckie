@@ -62,7 +62,7 @@ Kleio takes the question from my dissertation into software engineering: when is
 
 Underneath, Kleio is an open-source AI harness: the software that connects a model to your files, tools and memory. Chat, code, video and scheduled AI helpers all run on it, so you can change models without starting again.
 
-<img src="assets/kleio-review.svg" width="100%" alt="One AI does the work and another checks it. In Kleio’s Code sessions, a first AI does your task and a second AI checks it, sending it back if it finds a mistake. @help asks for a check whenever you like, and Autopilot checks finished work for you. Works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac.">
+<img src="assets/kleio-models.svg" width="100%" alt="One AI does the work and another checks it. In Kleio’s Code sessions, a first AI, such as ChatGPT, does your task and a second AI, such as Claude, checks it, sending it back if it finds a mistake. @help asks for a check whenever you like, and Autopilot checks finished work for you. Works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac.">
 
 **My part:** I built the always-on host, the link between devices, the AI helpers, voice calls and the iPhone app, which is in testing.
 
