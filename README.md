@@ -9,7 +9,7 @@ I’m finishing an MSc in Artificial Intelligence at **Queen Mary University of 
 | **Train and deploy models** | [AI-writing detector](https://github.com/fmckie/cw2-short-text-detection) and [news checker](https://github.com/KP-365/Fake_news) |
 | **Test whether they can be trusted** | [MSc dissertation](https://github.com/fmckie/Dissertations-supporting-material), on when language models are wrong |
 | **Build AI products** | [Kleio](https://github.com/fmckie/kleio), a Mac app where you choose which AI does the work and which one checks it |
-| **Run AI in production** | [MD-Pilot](https://md-pilot.com), a research agent for published health articles |
+| **Run AI in production** | [MD-Pilot](https://md-pilot.com), which turns medical research into easier health articles |
 
 ## Four projects, one question
 
@@ -68,7 +68,15 @@ Underneath, Kleio is an open-source AI harness: the software that connects a mod
 
 ## Also built
 
-**[MD-Pilot](https://md-pilot.com)** is a LangGraph research agent behind 85 health articles, with human review before publication.
+### [MD-Pilot](https://md-pilot.com)
+
+<a href="https://md-pilot.com"><img src="assets/md-pilot.svg" width="100%" alt="Medical research, in plain English, so people can have better conversations with their doctor. An AI agent finds trusted research, an AI writer drafts it in plain English, a person reviews it before it goes live, and the reader takes it to their doctor. Two screenshots from a real article show a clear answer and the signs to raise with a doctor."></a>
+
+Academic research can answer a lot of health questions, but it’s rarely written for the people asking them. I built MD-Pilot to turn it into articles that are easier to follow, so readers can go to their GP better informed and with better questions. It isn’t there to replace the doctor.
+
+The AI pipeline finds the research, works out what people are asking and drafts each article, then a person reviews it before publication. It has produced 85 articles.
+
+<sub>Python, LangGraph, OpenRouter. The screenshots are from a published article.</sub>
 
 ## 🛠️ Stack
 
