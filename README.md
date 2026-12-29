@@ -44,11 +44,11 @@ I fine-tuned DistilBERT to tell human posts from AI-generated ones, and to decli
 
 ### [3. Knowing When It Is Wrong: Anticipating Ensemble Uncertainty from Pre-Inference Signals](https://github.com/fmckie/Dissertations-supporting-material)
 
-<a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/knowing-when.svg" width="100%" alt="Knowing how often AI is wrong is not knowing when. An illustration shows two models that are both wrong 6 times in 20. Model A’s mistakes follow big market moves, so you could see them coming. Model B’s look random, so nothing warns you. The research asks how early we can spot the risk of a wrong answer, and when it is worth asking another model. It was tested on synthetic returns, the S&amp;P 500 and maths questions."></a>
+<a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/three-questions.webp" width="100%" alt="Knowing how often AI is wrong is not knowing when. An animation in three parts. Before asking: a candle chart of the S&amp;P 500 leads to a question mark for tomorrow, and recent prices gave no reliable warning of a wrong answer. After a reply: an AI gets a maths question wrong while saying it is 100% sure, but an unlikely word and a longer reply hint at the mistake. Asking another: a second model fixes one wrong answer and spoils one right answer. Over 455 market days it fixed 96 and spoiled 121."></a>
 
 I tested how early you can tell that a group of language models is about to be wrong, using synthetic market returns, real S&P 500 returns and maths questions. Market data gave no reliable warning beforehand, but on maths, each model’s own reply held clues to its mistakes. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy. Over 455 market days, switching to a second model fixed 96 wrong answers but spoiled 121 right ones, so I’m now taking that question into Kleio.
 
-<sub><b>MSc dissertation, individual research.</b> I fixed the main tests’ rules before reading the results.</sub>
+<sub><b>MSc dissertation, individual research.</b> I fixed the main tests’ rules before reading the results. In the animation, the prices and example days are illustrative. The maths reply is real, from a small Gemma model I ran for this example, not from the study.</sub>
 
 ### [4. Kleio](https://github.com/fmckie/kleio)
 
