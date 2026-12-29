@@ -62,7 +62,9 @@ Kleio takes the question from my dissertation into software engineering: when is
 
 Underneath, Kleio is an open-source AI harness: the software that connects a model to your files, tools and memory. Chat, code, video and scheduled AI helpers all run on it, so you can change models without starting again.
 
-<img src="assets/kleio-check.svg" width="100%" alt="One AI does the work and another checks it. In Kleio’s Code sessions, a first AI does the task and a second AI checks it, sending it back if it finds a mistake. @help asks for a check whenever you like, and Autopilot reviews finished work. Choose from Claude, ChatGPT, Grok, Kimi or a model on your own Mac. I built the always-on host, device link, AI helpers, voice calls and the iPhone app, which is in testing.">
+<img src="assets/kleio-review.svg" width="100%" alt="One AI does the work and another checks it. In Kleio’s Code sessions, a first AI does your task and a second AI checks it, sending it back if it finds a mistake. @help asks for a check whenever you like, and Autopilot checks finished work for you. Works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac.">
+
+**My part:** I built the always-on host, the link between devices, the AI helpers, voice calls and the iPhone app, which is in testing.
 
 <sub>The video shows the real app with a scripted example.</sub>
 
@@ -70,8 +72,10 @@ Underneath, Kleio is an open-source AI harness: the software that connects a mod
 
 **[MD-Pilot](https://md-pilot.com)** is a LangGraph research agent behind 85 health articles, with human review before publication.
 
+## 🛠️ Stack
+
+<p><img src="assets/badge-python.svg" height="24" alt="Python"> <img src="assets/badge-pytorch.svg" height="24" alt="PyTorch"> <img src="assets/badge-hugging-face.svg" height="24" alt="Hugging Face"> <img src="assets/badge-scikit-learn.svg" height="24" alt="scikit-learn"> <img src="assets/badge-langgraph.svg" height="24" alt="LangGraph"> <img src="assets/badge-pydantic-ai.svg" height="24" alt="Pydantic AI"> <img src="assets/badge-claude.svg" height="24" alt="Claude"> <img src="assets/badge-mcp.svg" height="24" alt="MCP"> <img src="assets/badge-ollama.svg" height="24" alt="Ollama"> <img src="assets/badge-fastapi.svg" height="24" alt="FastAPI"> <img src="assets/badge-postgres.svg" height="24" alt="Postgres"> <img src="assets/badge-pgvector.svg" height="24" alt="pgvector"> <img src="assets/badge-redis.svg" height="24" alt="Redis"> <img src="assets/badge-docker.svg" height="24" alt="Docker"> <img src="assets/badge-aws.svg" height="24" alt="AWS"></p>
+
 ## Work with me
 
 I’m in London and looking for machine learning and AI engineering roles. Get in touch on [LinkedIn](https://www.linkedin.com/in/finn-mckie-249541222) or by email at [wfmckie@gmail.com](mailto:wfmckie@gmail.com).
-
-<sub><b>Tools:</b> Python, PyTorch, Hugging Face Transformers, scikit-learn, LangGraph, Pydantic AI, pgvector, MCP, FastAPI, Postgres, Redis, Docker, AWS</sub>
