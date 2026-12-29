@@ -42,13 +42,13 @@ I fine-tuned DistilBERT to tell human posts from AI-generated ones, and to decli
 
 <sub><b>Individual project.</b> PyTorch, Hugging Face Transformers, scikit-learn, conformal prediction.</sub>
 
-### [3. MSc dissertation](https://github.com/fmckie/Dissertations-supporting-material)
+### [3. Knowing When It Is Wrong: Anticipating Ensemble Uncertainty from Pre-Inference Signals](https://github.com/fmckie/Dissertations-supporting-material)
 
-<a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/uncertainty.svg" width="100%" alt="Three ways to spot AI uncertainty, tested on synthetic returns, S&amp;P 500 returns and maths questions. Before asking: recent prices gave no reliable warning in 9 synthetic tests or over 93 S&amp;P 500 days; not tested on maths. After a reply: the first reply flagged group errors in 1 of 10 synthetic tests, while replies gave clues to a model’s own mistakes for 3 of 5 models on the S&amp;P 500 and 5 of 5 on maths. Asking one by one: 57% fewer calls on the S&amp;P 500 and on maths, with the effect on accuracy still unclear; not tested on synthetic returns."></a>
+<a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/knowing-when.svg" width="100%" alt="Knowing how often AI is wrong is not knowing when. An illustration shows two models that are both wrong 6 times in 20. Model A’s mistakes follow big market moves, so you could see them coming. Model B’s look random, so nothing warns you. The research asks how early we can spot the risk of a wrong answer, and when it is worth asking another model. It was tested on synthetic returns, the S&amp;P 500 and maths questions."></a>
 
-I tested how early you can tell that a group of language models is about to be wrong, using synthetic market returns, real S&P 500 returns and maths questions. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy. Over 455 market days, switching to a second model fixed 96 wrong answers but spoiled 121 right ones, so I’m now taking that question into Kleio.
+I tested how early you can tell that a group of language models is about to be wrong, using synthetic market returns, real S&P 500 returns and maths questions. Market data gave no reliable warning beforehand, but on maths, each model’s own reply held clues to its mistakes. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy. Over 455 market days, switching to a second model fixed 96 wrong answers but spoiled 121 right ones, so I’m now taking that question into Kleio.
 
-<sub><b>Individual research.</b> I fixed the main tests’ rules before reading the results.</sub>
+<sub><b>MSc dissertation, individual research.</b> I fixed the main tests’ rules before reading the results.</sub>
 
 ### [4. Kleio](https://github.com/fmckie/kleio)
 
@@ -63,8 +63,6 @@ Kleio takes the question from my dissertation into software engineering: when is
 Underneath, Kleio is an open-source AI harness: the software that connects a model to your files, tools and memory. Chat, code, video and scheduled AI helpers all run on it, so you can change models without starting again.
 
 <img src="assets/kleio-models.svg" width="100%" alt="One AI does the work and another checks it. In Kleio’s Code sessions, a first AI, such as ChatGPT, does your task and a second AI, such as Claude, checks it, sending it back if it finds a mistake. @help asks for a check whenever you like, and Autopilot checks finished work for you. Works with Claude, ChatGPT, Grok, Kimi or a model on your own Mac.">
-
-**My part:** I built the always-on host, the link between devices, the AI helpers, voice calls and the iPhone app, which is in testing.
 
 <sub>The video shows the real app with a scripted example.</sub>
 
