@@ -4,9 +4,11 @@
 
 I’m an AI engineer, and I’ve just submitted the dissertation for my MSc in Artificial Intelligence at **Queen Mary University of London**, with a **predicted Distinction**. At Revolution Advertising I moved from web development into AI engineering, and designed and built MD-Pilot, which turns medical research into articles people can understand.
 
-My main personal project is [**Kleio**](https://github.com/fmckie/kleio), a free Mac app that keeps your work in one place and lets you choose which AI does it. I’m looking for machine learning and AI engineering roles in London, and I’m available from January 2027.
+My main personal project is [**Kleio**](https://github.com/fmckie/kleio), a free Mac app that keeps your work in one place and lets you choose which AI does it.
 
 I have Distinctions in six of my seven taught modules. I train and test machine learning models, and I build the software that puts them to use.
+
+**I’m looking for machine learning and AI engineering roles in London, and I’m available from January 2027.**
 
 | What I do | Where to see it |
 | :-- | :-- |
@@ -35,7 +37,7 @@ A framework for spotting fake news that shows how it reached each answer. These 
 
 Confidence is how sure the model is of its label, not the chance that the story is true. Claude can explain the results in plain English, but can’t change the label.
 
-**My part in a team of three:** I built the explanation step, the pipeline that joins all four stages, the web app and its public deployment. I also fixed the training code, packaged the model for use, made the web search more reliable, and ran the baseline and evidence-check evaluations.
+**My part in a team of three:** I built the explanation step, the pipeline that joins the three checks and the explanation, the web app and its public deployment. I also fixed the training code, packaged the model for use, made the web search more reliable, and ran the baseline and evidence-check evaluations.
 
 <sub>RoBERTa, LoRA, DeBERTa, Claude, Gradio, Hugging Face. Waits in the recording are shortened.</sub>
 
