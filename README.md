@@ -87,9 +87,28 @@ The AI pipeline finds the research, works out what people are asking and drafts 
 
 <sub>Python, LangGraph, OpenRouter. The screenshots are from a published article.</sub>
 
-## 🛠️ Stack
+## 🧰 Stack
 
-<p><img src="assets/badge-python.svg" height="24" alt="Python"> <img src="assets/badge-pytorch.svg" height="24" alt="PyTorch"> <img src="assets/badge-hugging-face.svg" height="24" alt="Hugging Face"> <img src="assets/badge-scikit-learn.svg" height="24" alt="scikit-learn"> <img src="assets/badge-langgraph.svg" height="24" alt="LangGraph"> <img src="assets/badge-pydantic-ai.svg" height="24" alt="Pydantic AI"> <img src="assets/badge-claude.svg" height="24" alt="Claude"> <img src="assets/badge-mcp.svg" height="24" alt="MCP"> <img src="assets/badge-ollama.svg" height="24" alt="Ollama"> <img src="assets/badge-fastapi.svg" height="24" alt="FastAPI"> <img src="assets/badge-postgres.svg" height="24" alt="Postgres"> <img src="assets/badge-pgvector.svg" height="24" alt="pgvector"> <img src="assets/badge-redis.svg" height="24" alt="Redis"> <img src="assets/badge-docker.svg" height="24" alt="Docker"> <img src="assets/badge-aws.svg" height="24" alt="AWS"></p>
+<p align="center">
+  <img src="assets/stack/python.svg" width="48" height="48" alt="Python" title="Python">
+  <img src="assets/stack/pytorch.svg" width="48" height="48" alt="PyTorch" title="PyTorch">
+  <img src="assets/stack/hugging-face.svg" width="48" height="48" alt="Hugging Face" title="Hugging Face">
+  <img src="assets/stack/scikit-learn.svg" width="48" height="48" alt="scikit-learn" title="scikit-learn">
+  <img src="assets/stack/langgraph.svg" width="48" height="48" alt="LangGraph" title="LangGraph">
+  <img src="assets/stack/pydantic-ai.svg" width="48" height="48" alt="Pydantic AI" title="Pydantic AI">
+  <img src="assets/stack/claude.svg" width="48" height="48" alt="Claude" title="Claude">
+  <img src="assets/stack/mcp.svg" width="48" height="48" alt="MCP" title="MCP">
+  <img src="assets/stack/ollama.svg" width="48" height="48" alt="Ollama" title="Ollama">
+  <img src="assets/stack/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+  <img src="assets/stack/postgres.svg" width="48" height="48" alt="Postgres" title="Postgres">
+  <img src="assets/stack/redis.svg" width="48" height="48" alt="Redis" title="Redis">
+  <img src="assets/stack/docker.svg" width="48" height="48" alt="Docker" title="Docker">
+  <img src="assets/stack/aws.svg" width="48" height="48" alt="AWS" title="AWS">
+</p>
+
+<p align="center">
+  also&nbsp;&nbsp; <code>pgvector</code> <code>NumPy</code> <code>pandas</code> <code>XGBoost</code> <code>Gradio</code> <code>Git</code>
+</p>
 
 ## Work with me
 
