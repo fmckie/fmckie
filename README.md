@@ -2,7 +2,9 @@
   <img src="assets/hero.svg" width="100%" alt="Finn McKie, Machine Learning and AI Engineer, London. Neural networks: text passes through a network that decides whether a human or AI wrote it. AI engineering: a request goes to an agent with search, data, code and memory, and a check sends the work back until the answer is ready.">
 </p>
 
-I’m an AI engineer in London, finishing an MSc in Artificial Intelligence at **Queen Mary** with a **predicted Distinction**. At Revolution Advertising I moved from web development into AI engineering, and designed and built MD-Pilot, which turns medical research into articles people can understand. I’m looking for machine learning and AI engineering roles from January 2027.
+I’m an AI engineer, and I’ve just submitted the dissertation for my MSc in Artificial Intelligence at **Queen Mary University of London**, with a **predicted Distinction**. At Revolution Advertising I moved from web development into AI engineering, and designed and built MD-Pilot, which turns medical research into articles people can understand.
+
+My main personal project is [**Kleio**](https://github.com/fmckie/kleio), a free Mac app that keeps your work in one place and lets you choose which AI does it. I’m looking for machine learning and AI engineering roles in London, and I’m available from January 2027.
 
 I have Distinctions in six of my seven taught modules. I train and test machine learning models, and I build the software that puts them to use.
 
@@ -48,7 +50,9 @@ I fine-tuned DistilBERT to tell human posts from AI-generated ones, and to decli
 
 <a href="https://github.com/fmckie/Dissertations-supporting-material"><img src="assets/three-questions.webp" width="100%" alt="Knowing how often AI is wrong is not knowing when. An animation in three parts. Before asking: a candle chart of the S&amp;P 500 leads to a question mark for tomorrow, and recent prices gave no reliable warning of a wrong answer. After a reply: an AI gets a maths question wrong while saying it is 100% sure, but an unlikely word and a longer reply hint at the mistake. Asking another: a second model fixes one wrong answer and spoils one right answer. Over 455 market days it fixed 96 and spoiled 121."></a>
 
-I tested how early you can tell that a group of language models is about to be wrong, using synthetic market returns, real S&P 500 returns and maths questions. Market data gave no reliable warning beforehand, but on maths, each model’s own reply held clues to its mistakes. My stopping rule would have made 57% fewer model calls over 53 trading days, though I could not establish whether it kept the same accuracy. Over 455 market days, switching to a second model fixed 96 wrong answers but spoiled 121 right ones, so I’m now taking that question into Kleio.
+An AI can sound just as convincing when it’s wrong as when it’s right. I tested five small language models on stock market forecasts and maths questions, to see how early you can tell an answer will be wrong and when it’s worth asking another model.
+
+I found that predicting when the models will disagree isn’t the same as predicting when they’ll be wrong, and spotting a likely mistake doesn’t mean another model will fix it. Each of those decisions needs its own evidence. Where a mistake would be costly, the answer should be checked against something outside the models.
 
 <sub><b>MSc dissertation, individual research.</b> I fixed the main tests’ rules before reading the results. In the animation, the prices and example days are illustrative. The maths reply is real, from a small Gemma model I ran for this example, not from the study.</sub>
 
