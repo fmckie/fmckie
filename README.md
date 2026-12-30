@@ -77,15 +77,21 @@ Underneath, Kleio is an open-source AI harness: the software that connects a mod
 
 ## Also built
 
+### [Atlas Intel](https://github.com/fmckie/atlas-intel)
+
+<a href="https://github.com/fmckie/atlas-intel"><img src="assets/atlas-intel.webp" width="100%" alt="The Atlas Intel globe turns as data appears on it: 12,329 aircraft, fires seen from space, 185 earthquakes and six shipping routes. It then flies in to the Strait of Hormuz, where ships a day have fallen from 60 last year to 2 now."></a>
+
+**Atlas Intel is a geospatial analyser for world events.** It puts data on ships, aircraft, earthquakes, fires and news onto one globe, and it’s built to spot when separate sources point to the same event.
+
+Using ship counts alone, it picked up the 2021 Suez Canal blockage, the Red Sea attacks and the effect of the Iran war on the Strait of Hormuz. I’m now working on using news coverage to confirm drops like these.
+
+<sub>Python, FastAPI, TypeScript, Three.js. The clip shows the real app with data from 30 December 2026. I added the captions.</sub>
+
 ### [MD-Pilot](https://md-pilot.com)
 
-<a href="https://md-pilot.com"><img src="assets/md-pilot.svg" width="100%" alt="Medical research, in plain English, so people can have better conversations with their doctor. An AI agent finds trusted research, an AI writer drafts it in plain English, a person reviews it before it goes live, and the reader takes it to their doctor. Two screenshots from a real article show a clear answer and the signs to raise with a doctor."></a>
+As an AI Engineer at **Revolution Advertising Ltd** (2024 to 2026), I designed and built MD-Pilot to turn academic research into easy-to-read articles, so everyday people can have better conversations with their doctors. An AI pipeline finds the research and drafts each article, then a person reviews it before publication. It has produced 85 articles.
 
-MD-Pilot is where my AI engineering started. As an AI Engineer at **Revolution Advertising Ltd** (2024 to 2026), I designed and built it to turn academic research into easy-to-read articles, so everyday people can have better conversations with their doctors. It isn’t there to replace the doctor.
-
-The AI pipeline finds the research, works out what people are asking and drafts each article, then a person reviews it before publication. It has produced 85 articles.
-
-<sub>Python, LangGraph, OpenRouter. The screenshots are from a published article.</sub>
+<sub>Python, LangGraph, OpenRouter.</sub>
 
 ## 🧰 Stack
 
