@@ -2,9 +2,9 @@
   <img src="assets/hero.svg" width="100%" alt="Finn McKie, Machine Learning and AI Engineer, London. Neural networks: text passes through a network that decides whether a human or AI wrote it. AI engineering: a request goes to an agent with search, data, code and memory, and a check sends the work back until the answer is ready.">
 </p>
 
-I’m finishing an MSc in Artificial Intelligence at **Queen Mary University of London**, with Distinctions in six of my seven taught modules. I train and test machine learning models, and I build the software that puts them to use.
+I’m an AI engineer in London, finishing an MSc in Artificial Intelligence at **Queen Mary** with a **predicted Distinction**. At Revolution Advertising I moved from web development into AI engineering, and designed and built MD-Pilot, which turns medical research into articles people can understand. I’m looking for machine learning and AI engineering roles from January 2027.
 
-**I’m predicted a Distinction overall.**
+I have Distinctions in six of my seven taught modules. I train and test machine learning models, and I build the software that puts them to use.
 
 | What I do | Where to see it |
 | :-- | :-- |
