@@ -43,11 +43,11 @@ Confidence is how sure the model is of its label, not the chance that the story 
 
 ### [2. AI-writing detector](https://github.com/fmckie/cw2-short-text-detection)
 
-<a href="https://github.com/fmckie/cw2-short-text-detection"><img src="assets/detector.svg" width="100%" alt="Results on 2,386 test posts. With 5 words the detector answered 2% of posts and was right on 45% of those. With 10 words, 18% and 93%. With 15 words, 33% and 98%. With 20 words, 35% and 99%."></a>
+<a href="https://github.com/fmckie/cw2-short-text-detection"><img src="assets/detector.webp" width="100%" alt="An example post is cut to 5, 10, 15 and 20 words, and each version goes to a detector trained at that length. The first three give no answer and the 20-word one says the post is AI-written. Below are the real results on 2,386 test posts. With 5 words the detector answered 2% of posts and was right on 45% of those. With 10 words, 18% and 93%. With 15 words, 33% and 98%. With 20 words, 35% and 99%, so it declined about two in three."></a>
 
-I fine-tuned DistilBERT to tell human posts from AI-generated ones, and to decline when it has too little to go on. With twenty words, it answers about a third of posts and gets 99% of those right.
+I fine-tuned DistilBERT to tell human posts from AI-generated ones, and to decline when it has too little to go on. With twenty words, it answers about a third of posts and gets 99% of those right. When a single post was too short to judge, I tested estimating how much of a whole collection was AI-written instead.
 
-<sub><b>Individual project.</b> PyTorch, Hugging Face Transformers, scikit-learn, conformal prediction.</sub>
+<sub><b>Individual project.</b> PyTorch, Hugging Face Transformers, scikit-learn, conformal prediction. The post and its verdicts are an example. The squares are real results from 2,386 test posts, with a separate detector trained for each length.</sub>
 
 ### [3. Knowing When It Is Wrong: Anticipating Ensemble Uncertainty from Pre-Inference Signals](https://github.com/fmckie/Dissertations-supporting-material)
 
