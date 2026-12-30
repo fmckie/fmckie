@@ -79,13 +79,13 @@ Underneath, Kleio is an open-source AI harness: the software that connects a mod
 
 ### [Atlas Intel](https://github.com/fmckie/atlas-intel)
 
-<a href="https://github.com/fmckie/atlas-intel"><img src="assets/atlas-intel.webp" width="100%" alt="The Atlas Intel globe turns as data appears on it: 12,329 aircraft, fires seen from space, 185 earthquakes and six shipping routes. It then flies in to the Strait of Hormuz, where ships a day have fallen from 60 last year to 2 now."></a>
+<a href="https://github.com/fmckie/atlas-intel"><img src="assets/atlas-intel.webp" width="100%" alt="A walkthrough of the Atlas Intel app. Clicking an aircraft on the globe flies down to it and opens a file with its airline, route, height and speed. The walkthrough then visits a cargo ship in the Baltic, a fire in Australia, an earthquake in Argentina and the Strait of Hormuz, where ships a day have fallen from 60 a year ago to 2."></a>
 
-**Atlas Intel is a geospatial analyser for world events.** It puts data on ships, aircraft, earthquakes, fires and news onto one globe, and it’s built to spot when separate sources point to the same event.
+**Atlas Intel is a geospatial analyser for world events.** It puts live public data on ships, aircraft, earthquakes, fires and news onto one globe. Click any object to open a file on it, such as an aircraft’s route or a fire seen from space.
 
-Using ship counts alone, it picked up the 2021 Suez Canal blockage, the Red Sea attacks and the effect of the Iran war on the Strait of Hormuz. I’m now working on using news coverage to confirm drops like these.
+It’s built to spot when separate sources point to the same event. Using ship counts alone, it picked up the 2021 Suez Canal blockage, the Red Sea attacks and the effect of the Iran war on the Strait of Hormuz. I’m now working on using news coverage to confirm drops like these.
 
-<sub>Python, FastAPI, TypeScript, Three.js. The clip shows the real app with data from 30 December 2026. I added the captions.</sub>
+<sub>Python, FastAPI, TypeScript, Three.js. The clip shows the real app with data from 30 December 2026. The aircraft and ship models are illustrations. Close-up imagery: Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus Sentinel data 2016 &amp; 2017), CC BY 4.0.</sub>
 
 ### [MD-Pilot](https://md-pilot.com)
 
