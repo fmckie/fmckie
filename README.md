@@ -64,7 +64,7 @@ I found that predicting when the models will disagree isn’t the same as predic
 
 Here, an AI polishes a client email and drops the condition on a discount. Typing `@help` asks a second model to check it, while Autopilot reviews the work automatically.
 
-Kleio takes the question from my dissertation into software engineering: when is a second model worth asking? Code suits it because you can run the result and see whether the review helped. Next, I plan to benchmark Kleio against Claude Code and Codex, counting the errors a review introduces as well as those it fixes.
+Kleio carries on a question from my dissertation: when is another model worth asking? There I tested adaptive querying, which means asking another model only when it’s likely to help. For now, you ask for a check in Kleio with `@help`, or let Autopilot review finished work. Next, I plan to measure how often a review fixes a mistake and how often it adds one.
 
 Underneath, Kleio is an open-source AI harness: the software that connects a model to your files, tools and memory. Chat, code, video and scheduled AI helpers all run on it, so you can change models without starting again.
 
