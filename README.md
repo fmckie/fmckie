@@ -25,14 +25,15 @@ Each project tackles a different part of the same question: when can you trust a
 
 <a href="https://github.com/KP-365/Fake_news"><img src="assets/news-checker-demo.webp" width="100%" alt="Screen recording of the news checker. A hoax headline about 5G and coronavirus is labelled fake with 99.37% confidence, rated very stable and refuted by web evidence. A genuine headline about the Federal Reserve is then labelled real with 99.57% confidence, rated stable and supported by web evidence."></a>
 
-A framework for spotting fake news that tests each story in several ways, so you can see the reasons behind the answer:
+A framework for spotting fake news that shows how it reached each answer. These are the two stories in the recording:
 
-1. **Classify:** a fine-tuned RoBERTa model labels the story real or fake.
-2. **Measure certainty:** the model repeats its prediction 30 times with small random changes, to show how stable the answer is.
-3. **Check the evidence:** a web search finds sources, and a second model judges whether they support or refute the claim.
-4. **Explain:** Claude can turn those results into plain English, but can’t change the label.
+| Check | How it decides | 5G hoax | Federal Reserve story |
+| :-- | :-- | :-- | :-- |
+| **Label** | Scores the story as real and as fake, and the higher score wins | Fake, 99.37% confidence | Real, 99.57% confidence |
+| **Stability** | Runs 30 more times with small random changes. Under 2 points of variation is very stable, over 10 is unstable | Very stable, 0.4 points | Stable, 2.4 points |
+| **Web evidence** | A second model needs a score of at least 60% to say a source supports or refutes the claim | Refuted, 66% | Supported |
 
-The classifier was 99.6% accurate on 9,398 articles held back from its dataset, compared with 95.3% for a simpler word-based model.
+Confidence is how sure the model is of its label, not the chance that the story is true. Claude can explain the results in plain English, but can’t change the label.
 
 **My part in a team of three:** I built the explanation step, the pipeline that joins all four stages, the web app and its public deployment. I also fixed the training code, packaged the model for use, made the web search more reliable, and ran the baseline and evidence-check evaluations.
 
@@ -78,7 +79,7 @@ Underneath, Kleio is an open-source AI harness: the software that connects a mod
 
 <a href="https://md-pilot.com"><img src="assets/md-pilot.svg" width="100%" alt="Medical research, in plain English, so people can have better conversations with their doctor. An AI agent finds trusted research, an AI writer drafts it in plain English, a person reviews it before it goes live, and the reader takes it to their doctor. Two screenshots from a real article show a clear answer and the signs to raise with a doctor."></a>
 
-Academic research can answer a lot of health questions, but it’s rarely written for the people asking them. In my previous job, as an AI Engineer at **Revolution Advertising Ltd** (2024 to 2026), I designed and built MD-Pilot to turn it into articles that are easier to follow, so readers can go to their GP better informed and with better questions. It isn’t there to replace the doctor.
+MD-Pilot is where my AI engineering started. As an AI Engineer at **Revolution Advertising Ltd** (2024 to 2026), I designed and built it to turn academic research into easy-to-read articles, so everyday people can have better conversations with their doctors. It isn’t there to replace the doctor.
 
 The AI pipeline finds the research, works out what people are asking and drafts each article, then a person reviews it before publication. It has produced 85 articles.
 
