@@ -79,13 +79,13 @@ Underneath, Kleio is an open-source AI harness: the software that connects a mod
 
 ### [Atlas Intel](https://github.com/fmckie/atlas-intel)
 
-<a href="https://github.com/fmckie/atlas-intel"><img src="assets/atlas-intel.webp" width="100%" alt="The Atlas Intel app, filmed in use. The view starts in orbit, with thousands of aircraft and satellites around the Earth. It flies down to an airliner over Mexico and opens a file with its route, height and speed, then to the port of Rotterdam, shown as a photo and as a hologram drawn from map data. The daily brief then shows which goods, buyers and companies a story could affect."></a>
+<a href="https://github.com/fmckie/atlas-intel"><img src="assets/atlas-intel.webp" width="100%" alt="A walkthrough of the Atlas Intel app. It starts in orbit, flies down to an airliner over China and opens a file with its route, height and speed, then goes to the port of Rotterdam, shown as a photo and as a map drawn in light. The Markets page then explains why oil fell 9.2% this week, a company file shows what pushed Sasol’s shares, and the daily brief shows how different countries report the same story."></a>
 
-**Atlas Intel is a geospatial analyser for world events.** It puts public data on ships, aircraft, satellites, conflict, ports and markets onto one globe, and you can zoom from orbit to street level. A daily brief shows how outlets in different countries report the same story, and what it could affect.
+**Atlas Intel is a geospatial analyser for world events.** It puts public data on ships, aircraft, satellites, conflict, ports and markets onto one globe, and explains in plain English what moved and why. A daily brief shows how outlets in different countries report the same story, and what it could affect.
 
 It’s built to spot when separate sources point to the same event. Using ship counts alone, it picked up the 2021 Suez Canal blockage, the Red Sea attacks and the effect of the Iran war on the Strait of Hormuz. I’m now working on using news coverage to confirm drops like these.
 
-<sub>Python, FastAPI, TypeScript, Three.js, MapLibre. The clip shows the real app with data from 30 December 2026. The aircraft model is an illustration. Imagery: NASA, Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus Sentinel data 2016 &amp; 2017) and PDOK, Beeldmateriaal Nederland, all but NASA under CC BY 4.0. Map data © OpenStreetMap contributors.</sub>
+<sub>Python, FastAPI, TypeScript, Three.js, MapLibre. The clip shows the real app with data from 31 December 2026. I shortened some stops and added one caption. The aircraft model is an illustration. Imagery: NASA, Sentinel-2 cloudless 2016 by EOX (contains modified Copernicus Sentinel data 2016 &amp; 2017) and PDOK, Beeldmateriaal Nederland, all but NASA under CC BY 4.0. Map data © OpenStreetMap contributors.</sub>
 
 ### [MD-Pilot](https://md-pilot.com)
 
